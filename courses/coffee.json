@@ -1,0 +1,1948 @@
+{
+ "schema": 1,
+ "version": "1.0.0",
+ "id": "coffee",
+ "source": "Personal original coffee course",
+ "items": [
+  {
+   "id": "w000",
+   "kind": "word",
+   "en": "coffee",
+   "zh": "咖啡",
+   "ipa": "ˈkɑːfi",
+   "gb": "ˈkɒfi",
+   "example": "Coffee with milk, please.",
+   "trans": "请给我加奶的咖啡。",
+   "key": "coffee",
+   "pos": "名词",
+   "levels": [
+    0,
+    1,
+    2
+   ],
+   "hint": "两个音节，重音在前。尾音 /i/ 轻轻收住。"
+  },
+  {
+   "id": "w001",
+   "kind": "word",
+   "en": "milk",
+   "zh": "牛奶",
+   "ipa": "mɪlk",
+   "gb": "mɪlk",
+   "example": "Can I get some milk?",
+   "trans": "我可以要点牛奶吗？",
+   "key": "milk",
+   "pos": "名词",
+   "levels": [
+    0,
+    2
+   ],
+   "hint": "先发短元音 /ɪ/，舌尖上抬发 /l/，尾部 /k/ 不加额外元音。"
+  },
+  {
+   "id": "w002",
+   "kind": "word",
+   "en": "medium",
+   "zh": "中号的",
+   "ipa": "ˈmiːdiəm",
+   "gb": "ˈmiːdiəm",
+   "example": "Make it a medium, please.",
+   "trans": "请做成中杯。",
+   "key": "medium",
+   "pos": "形容词",
+   "levels": [
+    0,
+    2
+   ],
+   "hint": "重读开头的 /miː/，后半段轻读。"
+  },
+  {
+   "id": "w003",
+   "kind": "word",
+   "en": "water",
+   "zh": "水",
+   "ipa": "ˈwɔːtər",
+   "gb": "ˈwɔːtə",
+   "example": "Some water, please.",
+   "trans": "请给我一些水。",
+   "key": "water",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w004",
+   "kind": "word",
+   "en": "sugar",
+   "zh": "糖",
+   "ipa": "ˈʃʊɡər",
+   "gb": "ˈʃʊɡə",
+   "example": "I do not want sugar.",
+   "trans": "我不想加糖。",
+   "key": "sugar",
+   "pos": "名词",
+   "levels": [
+    0,
+    2
+   ],
+   "hint": "开头是 /ʃ/，嘴唇稍向前。"
+  },
+  {
+   "id": "w005",
+   "kind": "word",
+   "en": "hot",
+   "zh": "热的",
+   "ipa": "hɑːt",
+   "gb": "hɒt",
+   "example": "Is it hot?",
+   "trans": "这是热的吗？",
+   "key": "hot",
+   "pos": "形容词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w006",
+   "kind": "word",
+   "en": "cold",
+   "zh": "冷的",
+   "ipa": "koʊld",
+   "gb": "kəʊld",
+   "example": "I like cold drinks.",
+   "trans": "我喜欢冷饮。",
+   "key": "cold",
+   "pos": "形容词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w007",
+   "kind": "word",
+   "en": "ice",
+   "zh": "冰块",
+   "ipa": "aɪs",
+   "gb": "aɪs",
+   "example": "No ice, please.",
+   "trans": "请不要加冰。",
+   "key": "ice",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w008",
+   "kind": "word",
+   "en": "cup",
+   "zh": "杯子",
+   "ipa": "kʌp",
+   "gb": "kʌp",
+   "example": "One cup is enough.",
+   "trans": "一杯就够了。",
+   "key": "cup",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w009",
+   "kind": "word",
+   "en": "small",
+   "zh": "小号的",
+   "ipa": "smɔːl",
+   "gb": "smɔːl",
+   "example": "A small coffee, please.",
+   "trans": "请给我一小杯咖啡。",
+   "key": "small",
+   "pos": "形容词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w010",
+   "kind": "word",
+   "en": "large",
+   "zh": "大号的",
+   "ipa": "lɑːrdʒ",
+   "gb": "lɑːdʒ",
+   "example": "Can I get a large?",
+   "trans": "能给我大杯吗？",
+   "key": "large",
+   "pos": "形容词",
+   "levels": [
+    0,
+    2
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w011",
+   "kind": "word",
+   "en": "tea",
+   "zh": "茶",
+   "ipa": "tiː",
+   "gb": "tiː",
+   "example": "Do you have tea?",
+   "trans": "你们有茶吗？",
+   "key": "tea",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w012",
+   "kind": "word",
+   "en": "cake",
+   "zh": "蛋糕",
+   "ipa": "keɪk",
+   "gb": "keɪk",
+   "example": "I want some cake.",
+   "trans": "我想来点蛋糕。",
+   "key": "cake",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w013",
+   "kind": "word",
+   "en": "bread",
+   "zh": "面包",
+   "ipa": "bred",
+   "gb": "bred",
+   "example": "Is the bread fresh?",
+   "trans": "面包新鲜吗？",
+   "key": "bread",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w014",
+   "kind": "word",
+   "en": "sweet",
+   "zh": "甜的",
+   "ipa": "swiːt",
+   "gb": "swiːt",
+   "example": "This is too sweet.",
+   "trans": "这太甜了。",
+   "key": "sweet",
+   "pos": "形容词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w015",
+   "kind": "word",
+   "en": "black",
+   "zh": "不加奶的",
+   "ipa": "blæk",
+   "gb": "blæk",
+   "example": "I like my coffee black.",
+   "trans": "我喜欢喝黑咖啡。",
+   "key": "black",
+   "pos": "形容词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w016",
+   "kind": "word",
+   "en": "menu",
+   "zh": "菜单",
+   "ipa": "ˈmenjuː",
+   "gb": "ˈmenjuː",
+   "example": "Can I see the menu?",
+   "trans": "能看看菜单吗？",
+   "key": "menu",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w017",
+   "kind": "word",
+   "en": "table",
+   "zh": "桌子",
+   "ipa": "ˈteɪbəl",
+   "gb": "ˈteɪbəl",
+   "example": "Is this table free?",
+   "trans": "这桌有人吗？",
+   "key": "table",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w018",
+   "kind": "word",
+   "en": "seat",
+   "zh": "座位",
+   "ipa": "siːt",
+   "gb": "siːt",
+   "example": "Is that seat taken?",
+   "trans": "那个座位有人吗？",
+   "key": "seat",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w019",
+   "kind": "word",
+   "en": "please",
+   "zh": "请",
+   "ipa": "pliːz",
+   "gb": "pliːz",
+   "example": "Two cups, please.",
+   "trans": "请给我两个杯子。",
+   "key": "please",
+   "pos": "副词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w020",
+   "kind": "word",
+   "en": "thanks",
+   "zh": "谢谢",
+   "ipa": "θæŋks",
+   "gb": "θæŋks",
+   "example": "Thanks for your help.",
+   "trans": "谢谢你的帮助。",
+   "key": "thanks",
+   "pos": "感叹词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w021",
+   "kind": "word",
+   "en": "here",
+   "zh": "在这里",
+   "ipa": "hɪr",
+   "gb": "hɪə",
+   "example": "Can I sit here?",
+   "trans": "我可以坐这里吗？",
+   "key": "here",
+   "pos": "副词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w022",
+   "kind": "word",
+   "en": "bag",
+   "zh": "袋子",
+   "ipa": "bæɡ",
+   "gb": "bæɡ",
+   "example": "Can I have a bag?",
+   "trans": "可以给我一个袋子吗？",
+   "key": "bag",
+   "pos": "名词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w023",
+   "kind": "word",
+   "en": "name",
+   "zh": "名字",
+   "ipa": "neɪm",
+   "gb": "neɪm",
+   "example": "My name is Lee.",
+   "trans": "我叫李。",
+   "key": "name",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w024",
+   "kind": "word",
+   "en": "pay",
+   "zh": "付款",
+   "ipa": "peɪ",
+   "gb": "peɪ",
+   "example": "Can I pay now?",
+   "trans": "我现在能付款吗？",
+   "key": "pay",
+   "pos": "动词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w025",
+   "kind": "word",
+   "en": "card",
+   "zh": "卡",
+   "ipa": "kɑːrd",
+   "gb": "kɑːd",
+   "example": "Can I use my card?",
+   "trans": "可以刷卡吗？",
+   "key": "card",
+   "pos": "名词",
+   "levels": [
+    0,
+    1,
+    2
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w026",
+   "kind": "word",
+   "en": "cash",
+   "zh": "现金",
+   "ipa": "kæʃ",
+   "gb": "kæʃ",
+   "example": "I have cash.",
+   "trans": "我有现金。",
+   "key": "cash",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w027",
+   "kind": "word",
+   "en": "price",
+   "zh": "价格",
+   "ipa": "praɪs",
+   "gb": "praɪs",
+   "example": "What is the price?",
+   "trans": "价格是多少？",
+   "key": "price",
+   "pos": "名词",
+   "levels": [
+    0,
+    1,
+    2
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w028",
+   "kind": "word",
+   "en": "two",
+   "zh": "两个",
+   "ipa": "tuː",
+   "gb": "tuː",
+   "example": "I need two cups.",
+   "trans": "我需要两个杯子。",
+   "key": "two",
+   "pos": "数词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w029",
+   "kind": "word",
+   "en": "open",
+   "zh": "营业的",
+   "ipa": "ˈoʊpən",
+   "gb": "ˈəʊpən",
+   "example": "Are you open now?",
+   "trans": "你们现在营业吗？",
+   "key": "open",
+   "pos": "形容词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w030",
+   "kind": "word",
+   "en": "drink",
+   "zh": "饮料",
+   "ipa": "drɪŋk",
+   "gb": "drɪŋk",
+   "example": "This is my drink.",
+   "trans": "这是我的饮料。",
+   "key": "drink",
+   "pos": "名词",
+   "levels": [
+    0
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w031",
+   "kind": "word",
+   "en": "juice",
+   "zh": "果汁",
+   "ipa": "dʒuːs",
+   "gb": "dʒuːs",
+   "example": "Orange juice, please.",
+   "trans": "请给我橙汁。",
+   "key": "juice",
+   "pos": "名词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w032",
+   "kind": "word",
+   "en": "cookie",
+   "zh": "饼干",
+   "ipa": "ˈkʊki",
+   "gb": "ˈkʊki",
+   "example": "One cookie, please.",
+   "trans": "请给我一块饼干。",
+   "key": "cookie",
+   "pos": "名词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w033",
+   "kind": "word",
+   "en": "spoon",
+   "zh": "勺子",
+   "ipa": "spuːn",
+   "gb": "spuːn",
+   "example": "May I have a spoon?",
+   "trans": "可以给我一把勺子吗？",
+   "key": "spoon",
+   "pos": "名词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w034",
+   "kind": "word",
+   "en": "cream",
+   "zh": "奶油",
+   "ipa": "kriːm",
+   "gb": "kriːm",
+   "example": "Add some cream, please.",
+   "trans": "请加点奶油。",
+   "key": "cream",
+   "pos": "名词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w035",
+   "kind": "word",
+   "en": "size",
+   "zh": "尺寸",
+   "ipa": "saɪz",
+   "gb": "saɪz",
+   "example": "What size is this?",
+   "trans": "这是什么杯型？",
+   "key": "size",
+   "pos": "名词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w036",
+   "kind": "word",
+   "en": "more",
+   "zh": "更多",
+   "ipa": "mɔːr",
+   "gb": "mɔː",
+   "example": "A little more milk, please.",
+   "trans": "请再加一点奶。",
+   "key": "more",
+   "pos": "限定词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w037",
+   "kind": "word",
+   "en": "less",
+   "zh": "更少",
+   "ipa": "les",
+   "gb": "les",
+   "example": "Less ice, please.",
+   "trans": "请少冰。",
+   "key": "less",
+   "pos": "限定词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w038",
+   "kind": "word",
+   "en": "warm",
+   "zh": "温热的",
+   "ipa": "wɔːrm",
+   "gb": "wɔːm",
+   "example": "Can you make it warm?",
+   "trans": "可以做成温的吗？",
+   "key": "warm",
+   "pos": "形容词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w039",
+   "kind": "word",
+   "en": "ready",
+   "zh": "准备好的",
+   "ipa": "ˈredi",
+   "gb": "ˈredi",
+   "example": "Is my coffee ready?",
+   "trans": "我的咖啡好了吗？",
+   "key": "ready",
+   "pos": "形容词",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w040",
+   "kind": "word",
+   "en": "latte",
+   "zh": "拿铁",
+   "ipa": "ˈlɑːteɪ",
+   "gb": "ˈlæteɪ",
+   "example": "I ordered a latte.",
+   "trans": "我点了一杯拿铁。",
+   "key": "latte",
+   "pos": "名词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w041",
+   "kind": "word",
+   "en": "iced",
+   "zh": "冰的",
+   "ipa": "aɪst",
+   "gb": "aɪst",
+   "example": "Can I get it iced?",
+   "trans": "能做成冰的吗？",
+   "key": "iced",
+   "pos": "形容词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w042",
+   "kind": "word",
+   "en": "order",
+   "zh": "订单",
+   "ipa": "ˈɔːrdər",
+   "gb": "ˈɔːdə",
+   "example": "Can I change my order?",
+   "trans": "我能改一下订单吗？",
+   "key": "order",
+   "pos": "名词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w043",
+   "kind": "word",
+   "en": "change",
+   "zh": "零钱",
+   "ipa": "tʃeɪndʒ",
+   "gb": "tʃeɪndʒ",
+   "example": "Keep the change.",
+   "trans": "不用找零了。",
+   "key": "change",
+   "pos": "名词",
+   "levels": [
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w044",
+   "kind": "word",
+   "en": "lid",
+   "zh": "杯盖",
+   "ipa": "lɪd",
+   "gb": "lɪd",
+   "example": "Could I get a lid?",
+   "trans": "能给我一个盖子吗？",
+   "key": "lid",
+   "pos": "名词",
+   "levels": [
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w045",
+   "kind": "word",
+   "en": "straw",
+   "zh": "吸管",
+   "ipa": "strɔː",
+   "gb": "strɔː",
+   "example": "I do not need a straw.",
+   "trans": "我不需要吸管。",
+   "key": "straw",
+   "pos": "名词",
+   "levels": [
+    1
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w046",
+   "kind": "word",
+   "en": "receipt",
+   "zh": "收据",
+   "ipa": "rɪˈsiːt",
+   "gb": "rɪˈsiːt",
+   "example": "Could I get a receipt?",
+   "trans": "可以给我收据吗？",
+   "key": "receipt",
+   "pos": "名词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "字母 p 不发音，重读第二个音节。"
+  },
+  {
+   "id": "w047",
+   "kind": "word",
+   "en": "bitter",
+   "zh": "苦的",
+   "ipa": "ˈbɪtər",
+   "gb": "ˈbɪtə",
+   "example": "It tastes a little bitter.",
+   "trans": "味道有点苦。",
+   "key": "bitter",
+   "pos": "形容词",
+   "levels": [
+    1
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w048",
+   "kind": "word",
+   "en": "counter",
+   "zh": "柜台",
+   "ipa": "ˈkaʊntər",
+   "gb": "ˈkaʊntə",
+   "example": "Should I wait at the counter?",
+   "trans": "我应该在柜台等吗？",
+   "key": "counter",
+   "pos": "名词",
+   "levels": [
+    1
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w049",
+   "kind": "word",
+   "en": "extra",
+   "zh": "额外的",
+   "ipa": "ˈekstrə",
+   "gb": "ˈekstrə",
+   "example": "Does that cost extra?",
+   "trans": "这个要另外收费吗？",
+   "key": "extra",
+   "pos": "形容词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w050",
+   "kind": "word",
+   "en": "strong",
+   "zh": "浓的",
+   "ipa": "strɔːŋ",
+   "gb": "strɒŋ",
+   "example": "I like my coffee strong.",
+   "trans": "我喜欢浓咖啡。",
+   "key": "strong",
+   "pos": "形容词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w051",
+   "kind": "word",
+   "en": "double",
+   "zh": "双份的",
+   "ipa": "ˈdʌbəl",
+   "gb": "ˈdʌbəl",
+   "example": "Make it a double shot.",
+   "trans": "请加双份浓缩。",
+   "key": "double",
+   "pos": "形容词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w052",
+   "kind": "word",
+   "en": "flavor",
+   "zh": "风味",
+   "ipa": "ˈfleɪvər",
+   "gb": "ˈfleɪvə",
+   "example": "What flavor is the syrup?",
+   "trans": "糖浆是什么口味？",
+   "key": "flavor",
+   "pos": "名词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w053",
+   "kind": "word",
+   "en": "recommend",
+   "zh": "推荐",
+   "ipa": "ˌrekəˈmend",
+   "gb": "ˌrekəˈmend",
+   "example": "What do you recommend?",
+   "trans": "你推荐什么？",
+   "key": "recommend",
+   "pos": "动词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w054",
+   "kind": "word",
+   "en": "decaf",
+   "zh": "脱咖啡因的",
+   "ipa": "ˈdiːkæf",
+   "gb": "ˈdiːkæf",
+   "example": "Can you make that decaf?",
+   "trans": "可以换成低因的吗？",
+   "key": "decaf",
+   "pos": "形容词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w055",
+   "kind": "word",
+   "en": "espresso",
+   "zh": "意式浓缩",
+   "ipa": "eˈspresoʊ",
+   "gb": "eˈspresəʊ",
+   "example": "One shot of espresso is enough.",
+   "trans": "一份浓缩就够了。",
+   "key": "espresso",
+   "pos": "名词",
+   "levels": [
+    1,
+    2
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w056",
+   "kind": "word",
+   "en": "syrup",
+   "zh": "糖浆",
+   "ipa": "ˈsɪrəp",
+   "gb": "ˈsɪrəp",
+   "example": "Please skip the syrup.",
+   "trans": "请不要加糖浆。",
+   "key": "syrup",
+   "pos": "名词",
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w057",
+   "kind": "word",
+   "en": "caffeine",
+   "zh": "咖啡因",
+   "ipa": "kæˈfiːn",
+   "gb": "kæˈfiːn",
+   "example": "How much caffeine does it have?",
+   "trans": "这杯含多少咖啡因？",
+   "key": "caffeine",
+   "pos": "名词",
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w058",
+   "kind": "word",
+   "en": "replace",
+   "zh": "替换",
+   "ipa": "rɪˈpleɪs",
+   "gb": "rɪˈpleɪs",
+   "example": "Could you replace the milk with oat milk?",
+   "trans": "能把牛奶换成燕麦奶吗？",
+   "key": "replace",
+   "pos": "动词",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w059",
+   "kind": "word",
+   "en": "actually",
+   "zh": "其实",
+   "ipa": "ˈæktʃuəli",
+   "gb": "ˈæktʃuəli",
+   "example": "Actually, make it a large.",
+   "trans": "其实，还是换成大杯吧。",
+   "key": "actually",
+   "pos": "副词",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w060",
+   "kind": "word",
+   "en": "confirm",
+   "zh": "确认",
+   "ipa": "kənˈfɜːrm",
+   "gb": "kənˈfɜːm",
+   "example": "Could you confirm the total?",
+   "trans": "能确认一下总金额吗？",
+   "key": "confirm",
+   "pos": "动词",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w061",
+   "kind": "word",
+   "en": "refill",
+   "zh": "续杯",
+   "ipa": "ˈriːfɪl",
+   "gb": "ˈriːfɪl",
+   "example": "Is the first refill free?",
+   "trans": "第一次续杯免费吗？",
+   "key": "refill",
+   "pos": "名词",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w062",
+   "kind": "word",
+   "en": "regular",
+   "zh": "常规的",
+   "ipa": "ˈreɡjələr",
+   "gb": "ˈreɡjələ",
+   "example": "Is this the regular size?",
+   "trans": "这是常规杯型吗？",
+   "key": "regular",
+   "pos": "形容词",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w063",
+   "kind": "word",
+   "en": "signature",
+   "zh": "招牌的",
+   "ipa": "ˈsɪɡnətʃər",
+   "gb": "ˈsɪɡnətʃə",
+   "example": "What is your signature drink?",
+   "trans": "你们的招牌饮品是什么？",
+   "key": "signature",
+   "pos": "形容词",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w064",
+   "kind": "word",
+   "en": "roast",
+   "zh": "烘焙程度",
+   "ipa": "roʊst",
+   "gb": "rəʊst",
+   "example": "Which roast is less bitter?",
+   "trans": "哪种烘焙没那么苦？",
+   "key": "roast",
+   "pos": "名词",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "注意元音长短，收尾时避免多读一个元音。"
+  },
+  {
+   "id": "w065",
+   "kind": "word",
+   "en": "texture",
+   "zh": "口感",
+   "ipa": "ˈtekstʃər",
+   "gb": "ˈtekstʃə",
+   "example": "I prefer a smoother texture.",
+   "trans": "我更喜欢顺滑的口感。",
+   "key": "texture",
+   "pos": "名词",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w066",
+   "kind": "word",
+   "en": "alternative",
+   "zh": "替代品",
+   "ipa": "ɔːlˈtɜːrnətɪv",
+   "gb": "ɔːlˈtɜːnətɪv",
+   "example": "Is there a dairy-free alternative?",
+   "trans": "有不含乳制品的替代品吗？",
+   "key": "alternative",
+   "pos": "名词",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w067",
+   "kind": "word",
+   "en": "substitute",
+   "zh": "替代",
+   "ipa": "ˈsʌbstɪtuːt",
+   "gb": "ˈsʌbstɪtjuːt",
+   "example": "Could you substitute soy milk for cream?",
+   "trans": "能把奶油换成豆奶吗？",
+   "key": "substitute",
+   "pos": "动词",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w068",
+   "kind": "word",
+   "en": "preference",
+   "zh": "偏好",
+   "ipa": "ˈprefərəns",
+   "gb": "ˈprefərəns",
+   "example": "My preference is a lighter roast.",
+   "trans": "我更偏爱浅烘。",
+   "key": "preference",
+   "pos": "名词",
+   "levels": [
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w069",
+   "kind": "word",
+   "en": "surcharge",
+   "zh": "附加费",
+   "ipa": "ˈsɜːrtʃɑːrdʒ",
+   "gb": "ˈsɜːtʃɑːdʒ",
+   "example": "Is there a surcharge for oat milk?",
+   "trans": "换燕麦奶需要加价吗？",
+   "key": "surcharge",
+   "pos": "名词",
+   "levels": [
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w070",
+   "kind": "word",
+   "en": "clarify",
+   "zh": "澄清",
+   "ipa": "ˈklærəfaɪ",
+   "gb": "ˈklærəfaɪ",
+   "example": "Could you clarify what is included?",
+   "trans": "能说清楚包含什么吗？",
+   "key": "clarify",
+   "pos": "动词",
+   "levels": [
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w071",
+   "kind": "word",
+   "en": "difference",
+   "zh": "区别",
+   "ipa": "ˈdɪfərəns",
+   "gb": "ˈdɪfərəns",
+   "example": "What is the difference in price?",
+   "trans": "价格相差多少？",
+   "key": "difference",
+   "pos": "名词",
+   "levels": [
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w072",
+   "kind": "word",
+   "en": "balanced",
+   "zh": "均衡的",
+   "ipa": "ˈbælənst",
+   "gb": "ˈbælənst",
+   "example": "I enjoy a balanced blend.",
+   "trans": "我喜欢风味均衡的拼配咖啡。",
+   "key": "balanced",
+   "pos": "形容词",
+   "levels": [
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w073",
+   "kind": "word",
+   "en": "complimentary",
+   "zh": "赠送的",
+   "ipa": "ˌkɑːmplɪˈmentəri",
+   "gb": "ˌkɒmplɪˈmentəri",
+   "example": "Does the set include a complimentary refill?",
+   "trans": "套餐包含免费续杯吗？",
+   "key": "complimentary",
+   "pos": "形容词",
+   "levels": [
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w074",
+   "kind": "word",
+   "en": "discrepancy",
+   "zh": "差异",
+   "ipa": "dɪˈskrepənsi",
+   "gb": "dɪˈskrepənsi",
+   "example": "There is a discrepancy on my receipt.",
+   "trans": "我的收据上有处出入。",
+   "key": "discrepancy",
+   "pos": "名词",
+   "levels": [
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "w075",
+   "kind": "word",
+   "en": "refund",
+   "zh": "退款",
+   "ipa": "ˈriːfʌnd",
+   "gb": "ˈriːfʌnd",
+   "example": "Could I request a partial refund?",
+   "trans": "我能申请部分退款吗？",
+   "key": "refund",
+   "pos": "名词",
+   "levels": [
+    3
+   ],
+   "hint": "重读音标中 ˈ 后的音节，先慢读再跟上正常语速。"
+  },
+  {
+   "id": "p000",
+   "kind": "phrase",
+   "en": "to go",
+   "zh": "外带",
+   "ipa": "tə ˈɡoʊ",
+   "gb": "tə ˈɡəʊ",
+   "example": "To go, please.",
+   "trans": "请帮我打包带走。",
+   "key": "to go",
+   "pos": "常用短语",
+   "levels": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "hint": "to 弱读为 /tə/，重音落在 go。"
+  },
+  {
+   "id": "p001",
+   "kind": "phrase",
+   "en": "for here",
+   "zh": "在店里用",
+   "ipa": "fər ˈhɪr",
+   "gb": "fə ˈhɪə",
+   "example": "For here, please.",
+   "trans": "我在店里喝。",
+   "key": "for here",
+   "pos": "常用短语",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p002",
+   "kind": "phrase",
+   "en": "no ice",
+   "zh": "不加冰",
+   "ipa": "noʊ aɪs",
+   "gb": "nəʊ aɪs",
+   "example": "No ice in mine, please.",
+   "trans": "我这杯请不加冰。",
+   "key": "no ice",
+   "pos": "常用短语",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p003",
+   "kind": "phrase",
+   "en": "with milk",
+   "zh": "加牛奶",
+   "ipa": "wɪð mɪlk",
+   "gb": "wɪð mɪlk",
+   "example": "A coffee with milk, please.",
+   "trans": "请来一杯加奶咖啡。",
+   "key": "with milk",
+   "pos": "常用短语",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p004",
+   "kind": "phrase",
+   "en": "how much",
+   "zh": "多少钱",
+   "ipa": "haʊ mʌtʃ",
+   "gb": "haʊ mʌtʃ",
+   "example": "How much is it?",
+   "trans": "多少钱？",
+   "key": "how much",
+   "pos": "常用短语",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p005",
+   "kind": "phrase",
+   "en": "that’s all",
+   "zh": "就这些",
+   "ipa": "ðæts ɔːl",
+   "gb": "ðæts ɔːl",
+   "example": "That’s all, thanks.",
+   "trans": "就这些，谢谢。",
+   "key": "that’s all",
+   "pos": "常用短语",
+   "levels": [
+    0,
+    1,
+    2
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p006",
+   "kind": "phrase",
+   "en": "thank you",
+   "zh": "谢谢你",
+   "ipa": "θæŋk juː",
+   "gb": "θæŋk juː",
+   "example": "Thank you for the coffee.",
+   "trans": "谢谢你的咖啡。",
+   "key": "thank you",
+   "pos": "常用短语",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p007",
+   "kind": "phrase",
+   "en": "a little",
+   "zh": "一点",
+   "ipa": "ə ˈlɪtəl",
+   "gb": "ə ˈlɪtəl",
+   "example": "Just a little sugar, please.",
+   "trans": "只要一点点糖。",
+   "key": "a little",
+   "pos": "常用短语",
+   "levels": [
+    1,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p008",
+   "kind": "phrase",
+   "en": "by card",
+   "zh": "用卡付款",
+   "ipa": "baɪ kɑːrd",
+   "gb": "baɪ kɑːd",
+   "example": "Can I pay by card?",
+   "trans": "可以刷卡吗？",
+   "key": "by card",
+   "pos": "常用短语",
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p009",
+   "kind": "phrase",
+   "en": "without sugar",
+   "zh": "不加糖",
+   "ipa": "wɪˈðaʊt ˈʃʊɡər",
+   "gb": "wɪˈðaʊt ˈʃʊɡə",
+   "example": "I like it without sugar.",
+   "trans": "我喜欢不加糖。",
+   "key": "without sugar",
+   "pos": "常用短语",
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p010",
+   "kind": "phrase",
+   "en": "oat milk",
+   "zh": "燕麦奶",
+   "ipa": "oʊt mɪlk",
+   "gb": "əʊt mɪlk",
+   "example": "Can I get oat milk instead?",
+   "trans": "能换燕麦奶吗？",
+   "key": "oat milk",
+   "pos": "常用短语",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p011",
+   "kind": "phrase",
+   "en": "on the side",
+   "zh": "另放",
+   "ipa": "ɑːn ðə saɪd",
+   "gb": "ɒn ðə saɪd",
+   "example": "Please put the cream on the side.",
+   "trans": "请把奶油另放。",
+   "key": "on the side",
+   "pos": "常用短语",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p012",
+   "kind": "phrase",
+   "en": "a shot of",
+   "zh": "一份浓缩",
+   "ipa": "ə ʃɑːt əv",
+   "gb": "ə ʃɒt əv",
+   "example": "Add a shot of espresso, please.",
+   "trans": "请加一份浓缩。",
+   "key": "a shot of",
+   "pos": "常用短语",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p013",
+   "kind": "phrase",
+   "en": "change my order",
+   "zh": "修改订单",
+   "ipa": "tʃeɪndʒ maɪ ˈɔːrdər",
+   "gb": "tʃeɪndʒ maɪ ˈɔːdə",
+   "example": "Is it too late to change my order?",
+   "trans": "现在改订单还来得及吗？",
+   "key": "change my order",
+   "pos": "常用短语",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p014",
+   "kind": "phrase",
+   "en": "make it a large",
+   "zh": "换成大杯",
+   "ipa": "meɪk ɪt ə lɑːrdʒ",
+   "gb": "meɪk ɪt ə lɑːdʒ",
+   "example": "Actually, make it a large.",
+   "trans": "还是换成大杯吧。",
+   "key": "make it a large",
+   "pos": "常用短语",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p015",
+   "kind": "phrase",
+   "en": "pick up",
+   "zh": "取餐",
+   "ipa": "pɪk ʌp",
+   "gb": "pɪk ʌp",
+   "example": "Where do I pick up my drink?",
+   "trans": "我在哪取饮品？",
+   "key": "pick up",
+   "pos": "常用短语",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p016",
+   "kind": "phrase",
+   "en": "sold out",
+   "zh": "售罄",
+   "ipa": "soʊld aʊt",
+   "gb": "səʊld aʊt",
+   "example": "Is the cold brew sold out?",
+   "trans": "冷萃卖完了吗？",
+   "key": "sold out",
+   "pos": "常用短语",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p017",
+   "kind": "phrase",
+   "en": "light roast",
+   "zh": "浅度烘焙",
+   "ipa": "laɪt roʊst",
+   "gb": "laɪt rəʊst",
+   "example": "Do you have a light roast?",
+   "trans": "有浅烘咖啡吗？",
+   "key": "light roast",
+   "pos": "常用短语",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p018",
+   "kind": "phrase",
+   "en": "half sweet",
+   "zh": "半糖",
+   "ipa": "hæf swiːt",
+   "gb": "hɑːf swiːt",
+   "example": "Could you make it half sweet?",
+   "trans": "能做成半糖吗？",
+   "key": "half sweet",
+   "pos": "常用短语",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p019",
+   "kind": "phrase",
+   "en": "instead of",
+   "zh": "替代",
+   "ipa": "ɪnˈsted əv",
+   "gb": "ɪnˈsted əv",
+   "example": "Could I get soy milk instead of cream?",
+   "trans": "可以用豆奶替代奶油吗？",
+   "key": "instead of",
+   "pos": "常用短语",
+   "levels": [
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p020",
+   "kind": "phrase",
+   "en": "at no extra cost",
+   "zh": "不加价",
+   "ipa": "æt noʊ ˈekstrə kɑːst",
+   "gb": "æt nəʊ ˈekstrə kɒst",
+   "example": "Can I swap the milk at no extra cost?",
+   "trans": "换奶可以不加价吗？",
+   "key": "at no extra cost",
+   "pos": "常用短语",
+   "levels": [
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p021",
+   "kind": "phrase",
+   "en": "cut back on",
+   "zh": "减少",
+   "ipa": "kʌt bæk ɑːn",
+   "gb": "kʌt bæk ɒn",
+   "example": "I am trying to cut back on caffeine.",
+   "trans": "我正尝试少摄入咖啡因。",
+   "key": "cut back on",
+   "pos": "常用短语",
+   "levels": [
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p022",
+   "kind": "phrase",
+   "en": "a hint of",
+   "zh": "一丝",
+   "ipa": "ə hɪnt əv",
+   "gb": "ə hɪnt əv",
+   "example": "I would like a hint of vanilla.",
+   "trans": "我想要淡淡的香草味。",
+   "key": "a hint of",
+   "pos": "常用短语",
+   "levels": [
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "p023",
+   "kind": "phrase",
+   "en": "charged twice",
+   "zh": "被扣费两次",
+   "ipa": "tʃɑːrdʒd twaɪs",
+   "gb": "tʃɑːdʒd twaɪs",
+   "example": "It seems I was charged twice.",
+   "trans": "我好像被扣了两次款。",
+   "key": "charged twice",
+   "pos": "常用短语",
+   "levels": [
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s000",
+   "kind": "pattern",
+   "en": "Could I have",
+   "zh": "我能要……吗",
+   "ipa": "kʊd aɪ hæv",
+   "gb": "kʊd aɪ hæv",
+   "example": "Could I have a coffee, please?",
+   "trans": "能给我一杯咖啡吗？",
+   "key": "Could I have",
+   "pos": "实用句型",
+   "levels": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "hint": "Could 和 I 连在一起读，注意 have 的尾音 /v/。"
+  },
+  {
+   "id": "s001",
+   "kind": "pattern",
+   "en": "Can I get",
+   "zh": "能给我……吗",
+   "ipa": "kæn aɪ ɡet",
+   "gb": "kæn aɪ ɡet",
+   "example": "Can I get some water?",
+   "trans": "能给我点水吗？",
+   "key": "Can I get",
+   "pos": "实用句型",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s002",
+   "kind": "pattern",
+   "en": "I would like",
+   "zh": "我想要……",
+   "ipa": "aɪ wʊd laɪk",
+   "gb": "aɪ wʊd laɪk",
+   "example": "I would like a small tea.",
+   "trans": "我想要一小杯茶。",
+   "key": "I would like",
+   "pos": "实用句型",
+   "levels": [
+    0,
+    1
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s003",
+   "kind": "pattern",
+   "en": "Do you have",
+   "zh": "你们有……吗",
+   "ipa": "duː juː hæv",
+   "gb": "duː juː hæv",
+   "example": "Do you have any cookies?",
+   "trans": "你们有饼干吗？",
+   "key": "Do you have",
+   "pos": "实用句型",
+   "levels": [
+    1
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s004",
+   "kind": "pattern",
+   "en": "Can I pay",
+   "zh": "我能付款……吗",
+   "ipa": "kæn aɪ peɪ",
+   "gb": "kæn aɪ peɪ",
+   "example": "Can I pay in cash?",
+   "trans": "能付现金吗？",
+   "key": "Can I pay",
+   "pos": "实用句型",
+   "levels": [
+    1
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s005",
+   "kind": "pattern",
+   "en": "Could you make it",
+   "zh": "能把它做成……吗",
+   "ipa": "kʊd juː meɪk ɪt",
+   "gb": "kʊd juː meɪk ɪt",
+   "example": "Could you make it less sweet?",
+   "trans": "能做得不那么甜吗？",
+   "key": "Could you make it",
+   "pos": "实用句型",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s006",
+   "kind": "pattern",
+   "en": "How long will it take",
+   "zh": "需要多长时间",
+   "ipa": "haʊ lɔːŋ wɪl ɪt teɪk",
+   "gb": "haʊ lɒŋ wɪl ɪt teɪk",
+   "example": "How long will it take to prepare?",
+   "trans": "准备好需要多久？",
+   "key": "How long will it take",
+   "pos": "实用句型",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s007",
+   "kind": "pattern",
+   "en": "Would it be possible",
+   "zh": "是否可以……",
+   "ipa": "wʊd ɪt bi ˈpɑːsəbəl",
+   "gb": "wʊd ɪt bi ˈpɒsəbəl",
+   "example": "Would it be possible to change the size?",
+   "trans": "可以改杯型吗？",
+   "key": "Would it be possible",
+   "pos": "实用句型",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s008",
+   "kind": "pattern",
+   "en": "What would you recommend",
+   "zh": "你会推荐什么",
+   "ipa": "wʌt wʊd juː ˌrekəˈmend",
+   "gb": "wɒt wʊd juː ˌrekəˈmend",
+   "example": "What would you recommend for a hot day?",
+   "trans": "大热天你会推荐什么？",
+   "key": "What would you recommend",
+   "pos": "实用句型",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s009",
+   "kind": "pattern",
+   "en": "I was wondering if",
+   "zh": "我想问一下是否……",
+   "ipa": "aɪ wəz ˈwʌndərɪŋ ɪf",
+   "gb": "aɪ wəz ˈwʌndərɪŋ ɪf",
+   "example": "I was wondering if I could switch to decaf.",
+   "trans": "我想问问能不能换成低因。",
+   "key": "I was wondering if",
+   "pos": "实用句型",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s010",
+   "kind": "pattern",
+   "en": "Would you mind",
+   "zh": "能否麻烦你……",
+   "ipa": "wʊd juː maɪnd",
+   "gb": "wʊd juː maɪnd",
+   "example": "Would you mind checking the receipt?",
+   "trans": "能否麻烦你查一下收据？",
+   "key": "Would you mind",
+   "pos": "实用句型",
+   "levels": [
+    2,
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s011",
+   "kind": "pattern",
+   "en": "Just to clarify",
+   "zh": "我确认一下……",
+   "ipa": "dʒʌst tə ˈklærəfaɪ",
+   "gb": "dʒʌst tə ˈklærəfaɪ",
+   "example": "Just to clarify, is tax included?",
+   "trans": "我确认一下，含税吗？",
+   "key": "Just to clarify",
+   "pos": "实用句型",
+   "levels": [
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s012",
+   "kind": "pattern",
+   "en": "I would rather",
+   "zh": "我宁愿……",
+   "ipa": "aɪ wʊd ˈræðər",
+   "gb": "aɪ wʊd ˈrɑːðə",
+   "example": "I would rather wait for a fresh cup.",
+   "trans": "我宁愿等一杯新做的。",
+   "key": "I would rather",
+   "pos": "实用句型",
+   "levels": [
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s013",
+   "kind": "pattern",
+   "en": "Is there any chance",
+   "zh": "有没有可能……",
+   "ipa": "ɪz ðer ˈeni tʃæns",
+   "gb": "ɪz ðeər ˈeni tʃɑːns",
+   "example": "Is there any chance you could remake this?",
+   "trans": "能否帮我重做一杯？",
+   "key": "Is there any chance",
+   "pos": "实用句型",
+   "levels": [
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s014",
+   "kind": "pattern",
+   "en": "As long as",
+   "zh": "只要……",
+   "ipa": "æz lɔːŋ æz",
+   "gb": "æz lɒŋ æz",
+   "example": "As long as it is dairy-free, that works.",
+   "trans": "只要不含乳制品就行。",
+   "key": "As long as",
+   "pos": "实用句型",
+   "levels": [
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  },
+  {
+   "id": "s015",
+   "kind": "pattern",
+   "en": "Correct me if",
+   "zh": "如果有误请纠正我",
+   "ipa": "kəˈrekt mi ɪf",
+   "gb": "kəˈrekt mi ɪf",
+   "example": "Correct me if I am wrong, but is this a small?",
+   "trans": "如果我错了请纠正我，这是不是小杯？",
+   "key": "Correct me if",
+   "pos": "实用句型",
+   "levels": [
+    3
+   ],
+   "hint": "把整组当作一个意群，重读关键词，轻读功能词。"
+  }
+ ]
+}

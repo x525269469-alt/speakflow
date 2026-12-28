@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>SpeakFlow · 咖啡店文字体验</title>
+  <style>
+    *{box-sizing:border-box}
+    :root{color-scheme:dark;--mint:#66f1ce;--ink:#f0f6ff;--sub:#adbed3;--line:#273a51}
+    body{margin:0;color:var(--ink);background:radial-gradient(ellipse at top,#142e3c,#080e19 74%);min-height:100vh;font:16px/1.65 system-ui,"Microsoft YaHei UI",sans-serif}
+    main{width:min(760px,92vw);margin:auto;padding:clamp(18px,5vh,56px) 0 30px}
+    header,nav,.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+    header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:28px}
+    .logo{font-size:23px;letter-spacing:-.8px;display:flex;align-items:center;gap:9px}
+    svg{color:var(--mint)}
+    h1{font-size:clamp(25px,5vw,36px);letter-spacing:-.04em;line-height:1.25;margin:0 0 10px}
+    p{margin:6px 0 15px;color:var(--sub)}
+    small{font-size:14px;color:var(--sub)}
+    section{background:#101b2b;border:1px solid var(--line);border-radius:22px;padding:clamp(16px,4vw,30px);margin:22px 0 18px}
+    .line{color:var(--mint);font-weight:650}
+    .en{font-size:clamp(23px,4vw,31px);letter-spacing:-.02em;font-weight:700;margin-top:15px}
+    button,input{font:inherit;padding:10px 16px;border-radius:12px;border:1px solid #3c536e;background:#17263b;color:inherit}
+    button{cursor:pointer;font-weight:600}button:hover{border-color:var(--mint)}
+    :focus-visible{outline:3px solid #afa3ff;outline-offset:3px}
+    input{width:100%;margin:5px 0 12px;background:#080f1d}
+    .primary{color:#082c28;background:var(--mint);border-color:var(--mint)}
+    .examples{display:flex;gap:8px;flex-wrap:wrap}
+    .examples button{padding:6px 10px;font-size:14px}
+    output{display:block;border-left:3px solid var(--mint);padding:10px 15px;background:#142b35;margin-top:20px;overflow-wrap:anywhere}
+    output[data-state="check"]{background:#2c2530;border-color:#ffbd9b}
+    nav{margin-bottom:22px}
+    #reason{display:block;margin-top:4px;color:#d3ddeb}
+    @media(max-width:470px){header{gap:4px}header small{width:100%}.primary{flex:1}button{padding:9px 11px}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <b class="logo"><svg width="29" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 12v6M9 6v18M15 2v26M21 8v14M27 12v6" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>SpeakFlow</b>
+    <small>本地文字演示 · 无需麦克风或密钥</small>
+  </header>
+  <h1>少说一个词，订单会变吗？</h1>
+  <p>试试三句咖啡店用语。修改输入，看看哪些差异会影响跟读结果。</p>
+  <section>
+    <div class="line"><span id="task"></span><small id="count"></small></div>
+    <div class="en" id="target"></div>
+    <p id="translation"></p>
+    <label for="attempt">模拟转写文本</label>
+    <input id="attempt" maxlength="160" lang="en" spellcheck="false" autocomplete="off">
+    <div class="examples"><button id="different">试试容易出错的说法</button><button id="match">试试正确说法</button></div>
+    <output id="result" for="attempt" aria-live="polite"><b id="summary"></b><span id="reason"></span></output>
+  </section>
+  <nav><button id="reset">重新开始</button><button class="primary" id="next">下一句 →</button></nav>
+  <small>演示直接运行正式版的文本比对规则。匹配率用于核对跟读内容，不能衡量口音。这里不会联网、保存输入或写入学习进度。</small>
+  <noscript>请启用 JavaScript 并保留同目录里的 static 文件夹。</noscript>
+</main>
+<script src="static/logic.js"></script>
+<script>
+  const prompts = [
+    { task:'01 · 不加糖', key:'sugar', example:'I do not want sugar.', zh:'我不想加糖。', different:'I do want sugar.', match:"I don't want sugar.", note:'漏掉 not 会把“不加糖”变成“要加糖”。' },
+    { task:'02 · 确认数量', key:'please', example:'Two cups, please.', zh:'请给我两个杯子。', different:'Three cups, please.', match:'2 cups, please!', note:'杯子数量变了。two 和 2 都可以表示两个。' },
+    { task:'03 · 改成大杯', key:'make it a large', example:'Actually, make it a large.', zh:'还是换成大杯吧。', different:'Actually, make it a medium.', match:'Actually make it a large!', note:'medium 是中杯，large 才是大杯。' }
+  ];
+  const el = id => document.getElementById(id);
+  let active = 0;
+  function compare() {
+    const item = prompts[active], text = el('attempt').value;
+    const result = grade(item, 1, text);
+    el('result').dataset.state = result.pass ? 'pass' : 'check';
+    el('summary').textContent = result.silent ? '输入一句英语试试' :
+      '匹配率 ' + result.score + '%  ·  ' + (result.pass ? '内容匹配' : '需要重试');
+    const diff = [result.miss?.length && '缺少 ' + result.miss.join(' '),
+                  result.extra?.length && '多出 ' + result.extra.join(' ')].filter(Boolean).join('，');
+    el('reason').textContent = result.silent ? '也可以直接选择上面的示例。' :
+      result.pass ? '目标表达、否定和数量都符合要求，词级匹配率达到 80%。' :
+      norm(text) === norm(item.different) ? item.note : (diff || '请核对目标表达、否定和数量。');
+  }
+  function show(n) {
+    active = n;
+    const item = prompts[n];
+    el('task').textContent = item.task;
+    el('count').textContent = (n+1) + ' / ' + prompts.length;
+    el('target').textContent = item.example;
+    el('translation').textContent = item.zh;
+    el('attempt').value = item.different;
+    el('next').textContent = n === prompts.length-1 ? '回到第一句' : '下一句 →';
+    compare();
+  }
+  el('attempt').oninput = compare;
+  for (const id of ['match','different']) el(id).onclick = () => {
+    el('attempt').value = prompts[active][id]; compare();
+  };
+  el('reset').onclick = () => show(0);
+  el('next').onclick = () => show((active+1)%prompts.length);
+  show(0);
+</script>
+</body>
+</html>
