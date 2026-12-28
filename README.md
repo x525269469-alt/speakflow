@@ -4,13 +4,17 @@
 
 SpeakFlow 把跟读、情境对话和复习放在同一次练习里。先练 **“Actually, make it a large.”**，再和咖啡师改一次订单。练完可以看到，哪些表达是自己说出来的，哪些还需要提示。
 
-**[产品规划书](docs/SpeakFlow-Product-Plan.pdf)　·　[快速上手](docs/QUICKSTART.md)　·　[设计与验收](docs/PRODUCT.md)　·　[开发指南](CONTRIBUTING.md)　·　[版本记录](CHANGELOG.md)**
+**[下载文字演示](https://github.com/x525269469-alt/speakflow/raw/refs/heads/release-v0.2.2/dist/SpeakFlow-Demo-v0.2.2.zip)　·　[下载 Windows 版](https://github.com/x525269469-alt/speakflow/raw/refs/heads/release-v0.2.2/dist/SpeakFlow-Windows-v0.2.2.zip)　·　[产品规划书](docs/SpeakFlow-Product-Plan.pdf)**
+
+v0.2.2　|　[快速上手](docs/QUICKSTART.md)　·　[设计与验收](docs/PRODUCT.md)　·　[开发指南](CONTRIBUTING.md)　·　[版本记录](CHANGELOG.md)
 
 ![SpeakFlow 首页，日常练习和直接对话两个入口](docs/images/home.png)
 
 ## 先试一句，不用装 Python
 
-在 GitHub 点 **Code → Download ZIP**，完整解压后，双击 **[demo.html](demo.html)**。请保留旁边的 `static` 文件夹。这个文字演示无需麦克风或 API Key，直接调用正式版的[跟读判定函数](static/logic.js)。
+下载上方的文字演示包，解压后双击 **SpeakFlow-Demo.html**。第一句漏了 *not*，系统会提示重试。点「试试正确说法」，看看 **I don't want sugar.** 为什么能通过。整个过程可以离线完成，无需麦克风或 API Key。
+
+演示与正式版共用[跟读判定函数](static/logic.js)。如果下载的是仓库源码，直接打开根目录下的 [demo.html](demo.html)，保留旁边的 `static` 文件夹。
 
 | 目标句 | 模拟转写 | 判定 |
 | --- | --- | --- |

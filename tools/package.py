@@ -47,8 +47,14 @@ def package():
     if standalone == demo:
         sys.exit("Check static/logic.js reference in demo.html")
     preview = dest.parent / "SpeakFlow-Demo.html"
-    preview.write_text(standalone, encoding="utf-8")
-    print(dest, preview, sep="\n")
+    preview.write_text(standalone, encoding="utf-8", newline="\n")
+    demo_archive = dest.parent / f"SpeakFlow-Demo-v{version}.zip"
+    with ZipFile(demo_archive, "w") as z:
+        z.writestr(ZipInfo(preview.name), preview.read_bytes(), compress_type=ZIP_DEFLATED)
+    with ZipFile(demo_archive) as z:
+        if z.namelist() != [preview.name] or z.read(preview.name) != preview.read_bytes():
+            raise RuntimeError("Demo verification failed")
+    print(dest, preview, demo_archive, sep="\n")
 
 
 if __name__ == "__main__":
